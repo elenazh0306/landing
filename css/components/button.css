@@ -1,0 +1,16 @@
+.btn {
+  background-color: rgba(255, 192, 203, 0.589);
+  color: rgb(99, 14, 99);
+  border-radius: 10px;
+  padding: 2px 6px;
+  box-shadow: 1px 1px 10px rgb(99, 14, 99);
+  transition: 0.5s;
+}
+
+.btn:hover {
+  box-shadow: 3px 3px 10px rgba(255, 192, 203, 0.2);
+  border: 1px solid rgb(99, 14, 99);
+  background-color: rgba(255, 192, 203, 0.45);
+  text-shadow: 5px 5px 10px rgba(255, 192, 203, 0.2);
+  font-weight: 500;
+}
